@@ -37,6 +37,22 @@ execution is a narrower guarantee. Neither is a synonym for the other.
 
 ## Three Independent Permissions
 
+### Offline continuity between nodes
+
+The [offline knowledge and authenticated communication capability](offline-community.md)
+extends this node architecture with a separate communication path. Local computers
+retain the documents and AI models; compatible radio boards carry short requests,
+signed messages and HumanAPI requests for human assistance. This is not a transport
+for distributed inference or bulk model transfers.
+
+The public reference includes a signed-message simulator and
+[DIY TX/RX hardware documentation](../hardware/offline-community/README.md).
+Physical radio operation, confidential transport and autonomous power require
+separate qualification. Message authentication identifies the signer; it does not
+establish that a reported event is true or authorize an automated action.
+
+### Execution, data and improvement
+
 | Plane | What participation permits | What it does not permit |
 | --- | --- | --- |
 | Execution | Dispatch an authorized job and its necessary inputs to an approved node | Read arbitrary databases or train on inputs |
