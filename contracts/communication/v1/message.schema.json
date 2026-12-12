@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ecos:communication:message:v1",
+  "title": "Offline application message payload v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "id", "sender", "recipient", "kind", "issued_at", "expires_at", "body"],
+  "properties": {
+    "version": {"const": 1},
+    "id": {"type": "string", "format": "uuid"},
+    "sender": {"type": "string", "pattern": "^[a-zA-Z0-9_-]{1,64}$"},
+    "recipient": {"type": "string", "pattern": "^[a-zA-Z0-9_-]{1,64}$"},
+    "kind": {"enum": ["knowledge.request", "knowledge.answer", "human.request", "human.response", "sensor.observation"]},
+    "issued_at": {"type": "integer", "minimum": 0},
+    "expires_at": {"type": "integer", "minimum": 0},
+    "body": {"type": "object", "maxProperties": 16}
+  }
+}

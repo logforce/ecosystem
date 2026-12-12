@@ -27,6 +27,11 @@ test('ZIP contains only site dependencies, documents and licenses, with index at
   const entries = execFileSync('unzip', ['-Z1', target], {encoding:'utf8'}).trim().split('\n');
   assert.deepEqual(entries.sort(), [...websitePaths].sort());
   assert(entries.includes('index.html') && entries.includes('.nojekyll'));
+  for (const file of ['hardware/offline-community/tx-rx.svg',
+    'hardware/offline-community/wiring.svg', 'hardware/offline-community/BOM.csv',
+    'hardware/offline-community/connections.csv', 'hardware/offline-community/bench-record.json']) {
+    assert(entries.includes(file), `Missing downloadable assembly resource: ${file}`);
+  }
   assert(!entries.some(name => /^(?:components|crates|tests|scripts|internal|\.git|PUBLICATION)/.test(name)));
   assert(entries.includes('docs/ete-x.md'));
   assert(!entries.some(name => /\.(?:onnx|npy|whl)$/.test(name)));

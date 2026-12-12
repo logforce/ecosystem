@@ -21,6 +21,11 @@ export const websitePaths = [...new Set([
   'site/vendor/marked.js', 'site/vendor/purify.js',
   'assets/ecOS-ystem_logo.png', 'assets/ecOS-ystem_square_logo.png',
   'assets/local-compute-hero.png', 'assets/ot-system-hero.png', 'NOTICE', ...readerPaths,
+  'hardware/offline-community/BOM.csv', 'hardware/offline-community/connections.csv',
+  'hardware/offline-community/wiring.svg', 'hardware/offline-community/tx-rx.svg',
+  'hardware/offline-community/bench-record.json', 'contracts/communication/v1/message.schema.json',
+  'examples/offline-community/bridge.mjs', 'examples/offline-community/frames.mjs',
+  'examples/offline-community/prepare-radio.mjs',
 ])].sort();
 
 export function scanWebsiteText(name, text) {

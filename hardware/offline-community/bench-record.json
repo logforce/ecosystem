@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "profile": "OC-USB-868-01",
+  "status": "not_executed",
+  "observed_at": null,
+  "operator": null,
+  "country_and_region_checked": false,
+  "internet_disconnected": false,
+  "host_wireless_disabled": false,
+  "radio_wireless_and_mqtt_disabled": false,
+  "nodes": [{"role": "A", "board_revision": null, "frequency_variant": null, "firmware": null, "firmware_sha256": null, "sdk": null, "antenna": null}, {"role": "B", "board_revision": null, "frequency_variant": null, "firmware": null, "firmware_sha256": null, "sdk": null, "antenna": null}],
+  "trials": [],
+  "a_to_b_passed": false,
+  "b_to_a_passed": false,
+  "application_identity_qualified": false,
+  "application_confidentiality_qualified": false,
+  "real_local_inference_passed": false,
+  "energy_qualified": false
+}

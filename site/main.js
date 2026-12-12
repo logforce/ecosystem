@@ -210,11 +210,36 @@ function showDocument(name, hash = '', remember = true) {
   document.getElementById('reader-source').href = new URL(name, siteRoot).href;
   toc.replaceChildren();
   if (name.endsWith('.md')) {
+    // Validate image URLs during sanitization, before assigning HTML to the DOM.
+    // Documentation cannot cause third-party image requests or open an unlisted file.
+    DOMPurify.addHook('uponSanitizeAttribute', (node, attribute) => {
+      if (node.tagName !== 'IMG' || attribute.attrName !== 'src') return;
+      let url;
+      try { url = new URL(attribute.attrValue, new URL(name, siteRoot)); }
+      catch { attribute.keepAttr = false; return; }
+      const target = localPath(url);
+      if (!target || !files.has(target) || blocked.has(target) ||
+          !/\.(?:png|svg)$/i.test(target) || url.search || url.hash) {
+        attribute.keepAttr = false;
+      } else attribute.attrValue = url.href;
+    });
+    try {
     content.innerHTML = DOMPurify.sanitize(marked.parse(doc.content, { gfm: true }), {
       ALLOWED_TAGS: ['h1','h2','h3','h4','h5','h6','p','a','ul','ol','li','strong','em','del',
-        'blockquote','pre','code','hr','br','table','thead','tbody','tr','th','td'],
-      ALLOWED_ATTR: ['href','title','scope','colspan','rowspan','start'],
+        'blockquote','pre','code','hr','br','table','thead','tbody','tr','th','td','img'],
+      ALLOWED_ATTR: ['href','title','scope','colspan','rowspan','start','src','alt'],
     });
+    } finally { DOMPurify.removeHook('uponSanitizeAttribute'); }
+    for (const image of content.querySelectorAll('img:not([src])')) image.remove();
+    for (const image of content.querySelectorAll('img[src]')) {
+      const link = document.createElement('a');
+      link.href = image.src;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.title = 'Open full-size diagram';
+      image.replaceWith(link);
+      link.append(image);
+    }
   } else {
     const pre = document.createElement('pre');
     pre.className = 'plain-license';

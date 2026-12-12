@@ -6,7 +6,12 @@ import { collectSnapshot } from './publication.mjs';
 
 // Deliberately narrower than the source export: no release operations or decision history.
 export const readerPaths = [
-  'SPEC.md', 'docs/vision.md', 'docs/cogposix.md', 'docs/architecture.md',
+  'hardware/offline-community/tx-rx.md', 'hardware/offline-community/radio-setup.md',
+  'hardware/offline-community/bench-test.md', 'contracts/communication/v1/radio-transport.md',
+  'docs/offline-community.md', 'hardware/offline-community/README.md',
+  'hardware/offline-community/assembly.md', 'hardware/offline-community/energy.md',
+  'hardware/offline-community/qualification.md', 'contracts/communication/v1/README.md',
+  'examples/offline-community/README.md', 'SPEC.md', 'docs/vision.md', 'docs/cogposix.md', 'docs/architecture.md',
   'docs/distributed-intelligence.md', 'docs/deployment-examples.md',
   'docs/cogsheet-integration.md', 'docs/ete-x.md',
   'docs/models-and-capabilities.md', 'docs/operating-system.md', 'docs/security.md',

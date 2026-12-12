@@ -1,0 +1,12 @@
+node,connection,from,to,path,installed_by_builder,verification
+A,C1,Computer A USB data port,R1 USB-C receptacle,USB-A to USB-C data cable,yes,Serial device identified on computer A
+A,RF1,R1 LoRa U.FL/IPEX,Matched regional antenna A1,Compatible coax or matching pigtail,yes,Antenna attached before transmit; no connector strain
+A,UART1,On-board USB bridge,On-board ESP32-S3,Factory UART connection,no,Use original vendor schematic; no external jumper
+A,SPI1,On-board ESP32-S3,On-board SX1262,Factory SPI and control signals,no,Use official heltec-v3 firmware target
+A,RF-PATH1,On-board SX1262,On-board antenna connector,Factory RF circuitry,no,No external amplifier or circuit alteration
+B,C2,Computer B USB data port,R2 USB-C receptacle,USB-A to USB-C data cable,yes,Serial device identified on computer B
+B,RF2,R2 LoRa U.FL/IPEX,Matched regional antenna A2,Compatible coax or matching pigtail,yes,Antenna attached before transmit; no connector strain
+B,UART2,On-board USB bridge,On-board ESP32-S3,Factory UART connection,no,Use original vendor schematic; no external jumper
+B,SPI2,On-board ESP32-S3,On-board SX1262,Factory SPI and control signals,no,Use official heltec-v3 firmware target
+B,RF-PATH2,On-board SX1262,On-board antenna connector,Factory RF circuitry,no,No external amplifier or circuit alteration
+pair,LINK,R1 antenna,R2 antenna,Over-the-air LoRa path,no,Test A to B and B to A independently
