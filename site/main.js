@@ -82,7 +82,7 @@ const architectureTopics = {
   },
   nodes: {
     label: 'Control plane', title: 'Distribution starts with trusted membership.',
-    copy: 'A participating node needs authenticated identity, declared capabilities, health state and explicit enrollment in an ecOS policy domain.',
+    copy: 'A participating node needs authenticated identity, declared capabilities, health state and explicit enrollment in an ecOS policy domain. The offline capability extends this node architecture with local knowledge, signed messages and HumanAPI requests. Its radio path carries short messages, not distributed compute workloads.',
     role: 'Coordinate approved compute across machines', boundary: 'Network discovery is never authorization',
     status: 'Planned architecture; no distributed fabric is implemented',
   },
