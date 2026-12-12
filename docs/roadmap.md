@@ -169,3 +169,34 @@ roots, desktop and storage layout. Before public distribution, decide naming,
 third-party asset rights, specification IP governance and support lifecycle.
 Community licenses are selected in [LICENSE-SCOPE.md](../LICENSE-SCOPE.md).
 These remain future decisions, not capabilities established by the mock runtime.
+
+## 8. Offline Community Capability Track
+
+Added 12 December 2026. This native track reuses the existing execution and
+capability boundaries; it does not introduce another OS or replace F1–F3.
+
+| Gate | Deliverable | Evidence required |
+| --- | --- | --- |
+| OC0 | Draft contract, DIY reference and single-writer simulator | Signature, identity, tamper, replay, restart, expiry and HumanAPI tests |
+| OC1 | Provisioned local knowledge worker | Real local inference with cited sources and networking disabled |
+| OC2 | Meshtastic bridge on named boards | Regional profile, confidentiality, bounded fragmentation and loss/recovery tests |
+| OC3 | Application evidence exchange | Signed originals, receipts and sources survive portable import/export |
+| OC4 | Qualified autonomous installation | Power measurements, backup, update/rollback and outage test |
+
+OC0 is a reference implementation, not production release qualification. No radio
+or energy measurement is claimed. See [the complete design](offline-community.md)
+and [hardware acceptance record](../hardware/offline-community/qualification.md).
+
+### TX/RX reference increment — 12 December 2026
+
+The build guide now includes a two-transceiver diagram, external/factory connection
+schedule, private-channel procedure, initial TX-disabled profile helper and a blank
+A→B / B→A bench record. The original vendor schematic is linked with separate rights.
+Bounded software framing handles reordering, duplicates, expiry and cancellation;
+complete messages still pass the independent cryptographic verifier. The combined
+suite passes 48 tests. These results do not qualify physical radios, confidentiality,
+energy autonomy or a complete local-inference radio path.
+
+Next: supervised local knowledge service and confidential message service, official
+Meshtastic adapter, physical two-direction trials, application evidence exchange,
+then a measured supported deployment. General distributed compute remains separate.

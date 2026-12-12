@@ -155,6 +155,19 @@ authorized external-service routing remain planned. See
 [deployment examples](docs/deployment-examples.md) for OT, IoT, vision inspection,
 desktop document processing and explicitly enabled multi-node execution.
 
+## Offline Knowledge and Authenticated Communication
+
+**The internet may go dark. Knowledge must remain accessible.**
+
+A native community capability track combines provisioned local knowledge,
+authenticated messages and human assistance over an optional Meshtastic transport.
+Start with the [DIY radio reference](hardware/offline-community/README.md):
+component list, original wiring diagram, assembly instructions and qualification
+checklist. The [software simulator](examples/offline-community/README.md) tests
+identity, replay protection, durable evidence and HumanAPI transitions without
+radio hardware. Real RF, encryption and energy qualification remain separate gates.
+See the [capability architecture and status](docs/offline-community.md).
+
 ## Deployment Scenarios
 
 ecOS >_ CogPOSIX targets everyday personal computing as well as professional,

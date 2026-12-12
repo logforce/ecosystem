@@ -1,0 +1,9 @@
+reference,quantity,component,purchasing_specification,unit_cost_ex_vat,currency,status
+H1-H2,2,Existing computer,USB data; provisioned local runtime and knowledge; one terminal and one core host,,EUR,reuse existing equipment
+R1-R2,2,Heltec WiFi LoRa 32,V3 or V3.1 exact revision; 863-870 MHz variant; SX1262 and ESP32-S3,,EUR,supplier quote required
+A1-A2,2,LoRa antenna,Matched 863-870 MHz; connector compatible with board U.FL/IPEX,,EUR,verify bundle contents before purchase
+P1-P2,0-2,Optional antenna pigtail,U.FL/IPEX to antenna connector; correct gender and impedance,,EUR,only if needed
+C1-C2,2,USB data cable,USB-A to USB-C; verified data connection and adequate power,,EUR,may reuse existing cable
+E1-E2,2,Protective enclosure,Nonconductive mounts; antenna clearance; ventilation and cable strain relief,,EUR,optional for bench test
+M1,1,USB power meter,Voltage current energy logging; adequate measurement accuracy,,EUR,later energy qualification
+G1,0,Energy subsystem,Qualified generator charger protected buffer and rated output; separate reviewed profile,,EUR,not required for initial USB test
