@@ -12,7 +12,7 @@ export const readerPaths = [
   'hardware/offline-community/assembly.md', 'hardware/offline-community/energy.md',
   'hardware/offline-community/qualification.md', 'contracts/communication/v1/README.md',
   'examples/offline-community/README.md', 'SPEC.md', 'docs/vision.md', 'docs/cogposix.md', 'docs/architecture.md',
-  'docs/distributed-intelligence.md', 'docs/deployment-examples.md',
+  'docs/reliability.md', 'docs/distributed-intelligence.md', 'docs/deployment-examples.md',
   'docs/cogsheet-integration.md', 'docs/ete-x.md',
   'docs/models-and-capabilities.md', 'docs/operating-system.md', 'docs/security.md',
   'docs/adaptive-optimization.md', 'docs/roadmap.md', 'docs/development.md',

@@ -200,3 +200,7 @@ energy autonomy or a complete local-inference radio path.
 Next: supervised local knowledge service and confidential message service, official
 Meshtastic adapter, physical two-direction trials, application evidence exchange,
 then a measured supported deployment. General distributed compute remains separate.
+
+## Verification across milestones
+
+The [AI Engineering Reliability Layer proposal](reliability.md) separates worker completion from acceptance. Start with local evidence and independent negative tests. Distributed verification depends on trusted nodes and the same acceptance rules.

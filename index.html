@@ -161,6 +161,12 @@
         <article><span class="status working">Experimental / R3</span><h3>Real local inference</h3><p>A pinned ONNX CPU model, bounded worker exchanges, artifact checks and crash recovery.</p><a href="docs/onnx-worker.md">R3 evidence <span aria-hidden="true">↗</span></a></article>
         <article><span class="status planned">Next / R4 + R5</span><h3>Scheduling &amp; packages</h3><p>Resource accounting, scheduling policy and reviewed model packages. Applications and OS installation follow.</p><a href="docs/roadmap.md">Full roadmap <span aria-hidden="true">↗</span></a></article>
       </div>
+      <div class="section-heading" id="reliability">
+        <p class="eyebrow">AI Engineering Reliability Layer · Design proposal</p>
+        <h2>What makes a result acceptable?</h2>
+        <p>A worker can finish a job and still return the wrong answer. Our proposed contract lets an independent verifier check the result locally, record the evidence and flag missing proof before reuse.</p>
+        <a class="text-link" href="docs/reliability.md">Explore the contract and a worked example <span aria-hidden="true">→</span></a>
+      </div>
       <div class="evidence"><div><strong>30</strong><span>Linux Rust tests passed</span></div><div><strong>Rust + C</strong><span>Working application interfaces</span></div><div><strong>Local CPU</strong><span>Verified ONNX inference</span></div><a href="docs/onnx-worker.md">Read the validation report <span aria-hidden="true">↗</span></a></div>
     </section>
 

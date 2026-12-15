@@ -24,6 +24,7 @@
     { "path": "docs/vision.md", "license": "CC-BY-4.0" },
     { "path": "docs/architecture.md", "license": "CC-BY-4.0" },
     { "path": "docs/deployment-examples.md", "license": "CC-BY-4.0" },
+    { "path": "docs/reliability.md", "license": "CC-BY-4.0" },
     { "path": "docs/distributed-intelligence.md", "license": "CC-BY-4.0" },
     { "path": "docs/cogsheet-integration.md", "license": "CC-BY-4.0" },
     { "path": "docs/cogposix.md", "license": "CC-BY-4.0" },
