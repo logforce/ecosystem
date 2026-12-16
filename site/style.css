@@ -385,3 +385,10 @@ body.reader-open{overflow:hidden}#reader{padding:0;width:min(1160px,94%);height:
 .offline-community .text-link{color:#205c43}
 @media(max-width:760px){.node-continuity{padding:22px}.continuity-path{grid-template-columns:1fr;gap:10px;margin:22px 0}.continuity-path>div{display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:14px;text-align:left;padding:16px}.continuity-path img{grid-row:span 2;align-self:center;margin:0}.continuity-path div>span{margin-top:4px}.continuity-link{line-height:1;transform:rotate(90deg)}.offline-details{gap:28px}}
 @media(max-width:520px){.node-continuity{padding:18px}.continuity-heading{align-items:flex-start;gap:12px}.continuity-heading h3{font-size:18px}.continuity-heading p{font-size:13px}.offline-details{grid-template-columns:1fr}.offline-details h3{font-size:21px}.offline-actions{align-items:flex-start;flex-direction:column;gap:22px}.architecture-continuity{padding:12px;gap:10px}}
+.progress .reliability {
+  margin-top: clamp(40px, 5vw, 64px);
+  padding-top: clamp(32px, 4vw, 52px);
+  border-top: 1px solid #c8dddf;
+  scroll-margin-top: 20px;
+}
+.progress .reliability .text-link { color: #216d5c; }
