@@ -212,6 +212,7 @@ licenses, with an integrated documentation reader.
 | [Vision and product](docs/vision.md) | What is the platform designed to deliver, and what does sovereignty mean? |
 | [Architecture](docs/architecture.md) | What runs where, who owns resources, and how does execution work? |
 | [Deployment examples](docs/deployment-examples.md) | How would desktop, edge and OT/IoT applications use the system, and who acts on results? |
+| [AI Engineering Reliability Layer](docs/reliability.md) | How could a local verifier decide whether a result is safe to reuse? Design proposal and worked example. |
 | [Distributed intelligence](docs/distributed-intelligence.md) | How could explicitly enabled trusted nodes share compute and governed knowledge? |
 | [CogSheet™ integration](docs/cogsheet-integration.md) | Which responsibilities belong to the application, the capability contract and the OS runtime? |
 | [CogPOSIX contracts](docs/cogposix.md) | What does an application rely on? What is portable? |
